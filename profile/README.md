@@ -5,7 +5,7 @@
 - 📖 文档站：https://jeeflow-doc.mldong.com
 - 🚀 演示站（八语言在线体验）：https://jeeflow-demo.mldong.com
 
-<!-- mldong 组织主页 README（GitHub Overview 页自动展示，本仓 profile/README.md 为约定路径）。本仓独立维护、不走 sync-cn；Gitee/GitCode 组织主页另有对应版本（GitCode 指向 mldong/jeeflow-java 的 ORG_README.md），改动文案时记得同步两边。 -->
+<!-- mldong 组织主页 README（GitHub Overview 页自动展示，本仓 profile/README.md 为约定路径）。本页现分 jeeflow 与 MoonBit 两组，标题仍以 jeeflow 为主角。本仓独立维护、不走 sync-cn；Gitee/GitCode 组织主页另有对应版本（GitCode 指向 mldong/jeeflow-java 的 ORG_README.md），改动文案时记得同步两边——MoonBit 那一组在 Gitee/GitCode 侧尚无对应仓，要不要跟着搬由 owner 定。 -->
 
 ## 仓库一览
 
@@ -36,13 +36,43 @@
 
 打开演示站 https://jeeflow-demo.mldong.com ，切换 `?lang=java|go|python|node|php|rust|moon|csharp` 即可在同一套 UI 上体验八种语言的引擎实现：发起 → 审批 → 抄送 → 统计全流程。
 
+## MoonBit
+
+mldong 在 MoonBit（月兔）上的另一批项目：快速开发框架栈，以及能单独引入的组件与云存储客户端。组件和客户端都发到 mooncakes.io，`moon add` 即用；框架栈按仓库克隆运行。
+
+**框架栈**
+
+| 仓库 | 说明 |
+|------|------|
+| [mldong-moon](https://github.com/mldong/mldong-moon) | mldong 快速开发框架的 MoonBit 实现，与家族其他语言栈同一套接口契约：同样的响应信封、分页形状与权限码，前端和移动端不改代码即可切换后端 |
+
+**组件**
+
+| 仓库 | 说明 |
+|------|------|
+| [moon-token](https://github.com/mldong/moon-token) | 登录态与会话标准件：多设备会话、可替换的存储后端、逐路由权限守卫 |
+| [moon-hutool](https://github.com/mldong/moon-hutool) | 工具库，只依赖官方标准库，覆盖摘要与 MAC、编码、日期时间、HTTP 传输 |
+
+**云存储**
+
+| 仓库 | 说明 |
+|------|------|
+| [moon-file-storage](https://github.com/mldong/moon-file-storage) | 统一文件存储：上传、下载、记录持久化、前端直传预签名、分片，换后端只改配置。包名前缀 `mldong/moon-file-storage`，各后端适配按 `-local` / `-s3` / `-oss` / `-qiniu` / `-ftp` 后缀单独引；另发 `-verify`，接入新平台照着它写一条实现 |
+| [moon-s3](https://github.com/mldong/moon-s3) | S3 协议客户端与 Signature V4 签名 |
+| [moon-oss](https://github.com/mldong/moon-oss) | 阿里云 OSS 原生协议客户端 |
+| [moon-kodo](https://github.com/mldong/moon-kodo) | 七牛 Kodo 原生协议客户端 |
+
+这些客户端各自独立发布，不通过 moon-file-storage 也能直接引入；已接入哪些后端、各自支持到哪个操作，见各仓 README 的进度表。工作流引擎的 MoonBit 实现是上方 jeeflow 一览里的 [jeeflow-moon](https://github.com/mldong/jeeflow-moon)，跟这批组件不是一回事。
+
 ## 同步说明
 
-本组织各仓开发主仓在 GitHub；发布打 tag 时 CI（sync-cn）自动将 master + 全部 tag 同步至 Gitee / GitCode 同名仓库，内容与正式发布物一致。uni-jeeflow-app 无发版 tag，push master 即同步（不同步 tag）。
+jeeflow 各仓开发主仓在 GitHub；发布打 tag 时 CI（sync-cn）自动将 master + 全部 tag 同步至 Gitee / GitCode 同名仓库，内容与正式发布物一致。uni-jeeflow-app 无发版 tag，push master 即同步（不同步 tag）。
+
+MoonBit 那批仓不在 sync-cn 的同步范围内，只在本仓和 mooncakes.io 分发。
 
 ## 相关生态
 
-- **mldong 快速开发框架**：13 语言栈（Java / Python / Go / Node / PHP / Rust / C# 等）已内置或集成 jeeflow 引擎
+- **mldong 快速开发框架**：多语言栈（Java / Python / Go / Node / PHP / Rust / C# / MoonBit 等）已内置或集成 jeeflow 引擎，MoonBit 栈见上方 [mldong-moon](https://github.com/mldong/mldong-moon)
 - **uni-jeeflow-app**：基于 uni-app x 的移动审批端，见 [github.com/mldong/uni-jeeflow-app](https://github.com/mldong/uni-jeeflow-app)
 
 ## License
