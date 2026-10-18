@@ -5,7 +5,7 @@
 - 📖 文档站：https://jeeflow-doc.mldong.com
 - 🚀 演示站（八语言在线体验）：https://jeeflow-demo.mldong.com
 
-<!-- mldong 组织主页 README（GitHub Overview 页自动展示，本仓 profile/README.md 为约定路径）。本页现分 jeeflow 与 MoonBit 两组，标题仍以 jeeflow 为主角。本仓独立维护、不走 sync-cn；Gitee/GitCode 组织主页另有对应版本（GitCode 指向 mldong/jeeflow-java 的 ORG_README.md），改动文案时记得同步两边——MoonBit 那一组在 Gitee/GitCode 侧尚无对应仓，要不要跟着搬由 owner 定。 -->
+<!-- mldong 组织主页 README（GitHub Overview 页自动展示，本仓 profile/README.md 为约定路径）。本页现分 jeeflow 与 MoonBit 两组，标题仍以 jeeflow 为主角。本仓独立维护、不走 sync-cn；Gitee/GitCode 组织主页另有对应版本（GitCode 指向 mldong/jeeflow-java 的 ORG_README.md），改动文案时记得同步两边——MoonBit 那一组不进 Gitee / GitCode（owner 2026-10-18 定：先不考虑），国内那两个组织主页仍以 jeeflow 为全部内容。 -->
 
 ## 仓库一览
 
@@ -38,7 +38,7 @@
 
 ## MoonBit
 
-mldong 在 MoonBit（月兔）上的另一批项目：快速开发框架栈，以及能单独引入的组件与云存储客户端。组件和客户端都发到 mooncakes.io，`moon add` 即用；框架栈按仓库克隆运行。
+mldong 在 MoonBit（月兔）上的另一批项目：快速开发框架栈，以及能单独引入的组件与云存储客户端。框架栈按仓库克隆运行；下表里给了包名的，都能在 mooncakes.io 直接 `moon add`。
 
 **框架栈**
 
@@ -50,19 +50,20 @@ mldong 在 MoonBit（月兔）上的另一批项目：快速开发框架栈，�
 
 | 仓库 | 说明 |
 |------|------|
-| [moon-token](https://github.com/mldong/moon-token) | 登录态与会话标准件：多设备会话、可替换的存储后端、逐路由权限守卫 |
-| [moon-hutool](https://github.com/mldong/moon-hutool) | 工具库，只依赖官方标准库，覆盖摘要与 MAC、编码、日期时间、HTTP 传输 |
+| [moon-token](https://github.com/mldong/moon-token) | 登录态与会话标准件，多设备会话、可替换的存储后端、逐路由权限守卫，包名 `mldong/moon-token` |
+| [moon-hutool](https://github.com/mldong/moon-hutool) | 工具库，只依赖官方标准库，覆盖摘要与 MAC、编码、日期时间、HTTP 传输，包名 `mldong/moon-hutool` |
 
 **云存储**
 
 | 仓库 | 说明 |
 |------|------|
-| [moon-file-storage](https://github.com/mldong/moon-file-storage) | 统一文件存储：上传、下载、记录持久化、前端直传预签名、分片，换后端只改配置。包名前缀 `mldong/moon-file-storage`，各后端适配按 `-local` / `-s3` / `-oss` / `-qiniu` / `-ftp` 后缀单独引；另发 `-verify`，接入新平台照着它写一条实现 |
-| [moon-s3](https://github.com/mldong/moon-s3) | S3 协议客户端与 Signature V4 签名 |
-| [moon-oss](https://github.com/mldong/moon-oss) | 阿里云 OSS 原生协议客户端 |
-| [moon-kodo](https://github.com/mldong/moon-kodo) | 七牛 Kodo 原生协议客户端 |
+| [moon-file-storage](https://github.com/mldong/moon-file-storage) | 统一文件存储：上传、下载、记录持久化、前端直传预签名、分片，换后端只改配置。包名前缀 `mldong/moon-file-storage`，各后端适配按 `-local` / `-s3` / `-oss` / `-qiniu` / `-ftp` 后缀单独引，另有 `-verify` 供接入新平台时照它写一条实现 |
+| [moon-s3](https://github.com/mldong/moon-s3) | S3 协议客户端与 Signature V4 签名，包名 `mldong/moon-s3` |
+| [moon-oss](https://github.com/mldong/moon-oss) | 阿里云 OSS 原生协议客户端，包名 `mldong/moon-oss` |
+| [moon-kodo](https://github.com/mldong/moon-kodo) | 七牛 Kodo 原生协议客户端，包名 `mldong/moon-kodo` |
+| [moon-cos](https://github.com/mldong/moon-cos) | 腾讯云 COS 原生 XML-API 客户端，走官方 `q-sign-*` 签名与虚主机寻址，覆盖对象读写与删除、条件读、单层列举、同平台复制、手动分片、预签名 GET 与 PUT、对象级 canned ACL、列桶 |
 
-这些客户端各自独立发布，不通过 moon-file-storage 也能直接引入；已接入哪些后端、各自支持到哪个操作，见各仓 README 的进度表。工作流引擎的 MoonBit 实现是上方 jeeflow 一览里的 [jeeflow-moon](https://github.com/mldong/jeeflow-moon)，跟这批组件不是一回事。
+这些客户端都不依赖 moon-file-storage，可以只用它们；后端接入走到哪一步、各自支持哪些操作，以各仓 README 的进度表为准。工作流引擎的 MoonBit 实现是上方 jeeflow 一览里的 [jeeflow-moon](https://github.com/mldong/jeeflow-moon)，跟这批组件不是一回事。
 
 ## 同步说明
 
