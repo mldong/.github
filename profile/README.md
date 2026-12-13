@@ -20,6 +20,7 @@
 | [jeeflow-moon](https://github.com/mldong/jeeflow-moon) | MoonBit | mooncakes.io 四模块：`mldong/jeeflow-core` / `jeeflow-persist` / `jeeflow-repository-mysql` / `jeeflow-facade` |
 | [jeeflow-csharp](https://github.com/mldong/jeeflow-csharp) | C#/.NET | NuGet 四包：`Mldong.Jeeflow.Core` / `Repository.MySql` / `Persist` / `Facade` |
 | [jeeflow-ui](https://github.com/mldong/jeeflow-ui) | Vue 3 / TypeScript | 统一前端（工作台 + 流程设计器，演示站同款） |
+| [mldong-vben5-jeeflow](https://github.com/mldong/mldong-vben5-jeeflow) | Vue 3 / TypeScript | 流程中心薄壳：vben5 基座只加一层 jeeflow 集成层（[Gitee](https://gitee.com/mldong/mldong-vben5-jeeflow) / [GitCode](https://gitcode.com/mldong/mldong-vben5-jeeflow) 镜像） |
 | [uni-jeeflow-app](https://github.com/mldong/uni-jeeflow-app) | uni-app x（Android） | 移动审批端（待办 / 审批 / 发起 / 流程图，已有 Gitee / GitCode 镜像） |
 
 ## 特性
@@ -67,7 +68,7 @@ mldong 在 MoonBit（月兔）上的另一批项目：快速开发框架栈，�
 
 ## 同步说明
 
-jeeflow 各仓开发主仓在 GitHub；发布打 tag 时 CI（sync-cn）自动将 master + 全部 tag 同步至 Gitee / GitCode 同名仓库，内容与正式发布物一致。uni-jeeflow-app 无发版 tag，push master 即同步（不同步 tag）。
+jeeflow 各仓开发主仓在 GitHub；发布打 tag 时 CI（sync-cn）自动将 master + 全部 tag 同步至 Gitee / GitCode 同名仓库，内容与正式发布物一致。uni-jeeflow-app 无发版 tag，push master 即同步（不同步 tag）；mldong-vben5-jeeflow 为薄壳前端，push master 即同步 master，打 tag 时再同步全部 tag。
 
 MoonBit 那批仓不在 sync-cn 的同步范围内，只在本仓和 mooncakes.io 分发。
 
