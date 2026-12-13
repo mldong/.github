@@ -37,6 +37,16 @@
 
 打开演示站 https://jeeflow-demo.mldong.com ，切换 `?lang=java|go|python|node|php|rust|moon|csharp` 即可在同一套 UI 上体验八种语言的引擎实现：发起 → 审批 → 抄送 → 统计全流程。
 
+## mldong 快速开发框架（Java 版）
+
+主仓：[mldong/mldong](https://github.com/mldong/mldong)
+
+| 分支 | 技术栈 | 说明 |
+|------|--------|------|
+| `master` | Java 8 + Spring Boot 2 | boot2 版本 |
+| `boot3` | Java 17 + Spring Boot 3 | boot3 版本 |
+| `boot4` | Java 21 + Spring Boot 4 | 暂未开源，请联系作者 |
+
 ## MoonBit
 
 mldong 在 MoonBit（月兔）上的另一批项目：快速开发框架栈，以及能单独引入的组件与云存储客户端。框架栈按仓库克隆运行；下表里给了包名的，都能在 mooncakes.io 直接 `moon add`。
@@ -74,7 +84,7 @@ MoonBit 那批仓不在 sync-cn 的同步范围内，只在本仓和 mooncakes.i
 
 ## 相关生态
 
-- **mldong 快速开发框架**：多语言栈（Java / Python / Go / Node / PHP / Rust / C# / MoonBit 等）已内置或集成 jeeflow 引擎，MoonBit 栈见上方 [mldong-moon](https://github.com/mldong/mldong-moon)
+- **mldong 快速开发框架**：多语言栈（Java / Python / Go / Node / PHP / Rust / C# / MoonBit 等）已内置或集成 jeeflow 引擎；Java 主仓见 [mldong/mldong](https://github.com/mldong/mldong)，MoonBit 栈见上方 [mldong-moon](https://github.com/mldong/mldong-moon)
 - **uni-jeeflow-app**：基于 uni-app x 的移动审批端，见 [github.com/mldong/uni-jeeflow-app](https://github.com/mldong/uni-jeeflow-app)
 
 ## License
